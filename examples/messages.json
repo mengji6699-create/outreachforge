@@ -1,0 +1,15 @@
+{
+  "messages": [
+    {
+      "to": "buyer@example.test",
+      "subject": "Materials for your component catalogue",
+      "text": "Hello Example Components team,\n\nWe supply materials for industrial components. Could you point me to the specifications your team uses for this category?\n\nBest regards,\nExample Supplier",
+      "context": {
+        "company": "Example Components",
+        "company_key": "example:001",
+        "language": "en",
+        "contact_purpose": "procurement"
+      }
+    }
+  ]
+}

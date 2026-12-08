@@ -1,0 +1,3 @@
+company_key,company,email,contact_level,language,fit_basis
+example:001,Example Components,buyer@example.test,procurement,en,Sample catalogue lists components related to the product
+example:001,Example Components,sales@example.test,sales,en,Same example company
