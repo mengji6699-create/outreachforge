@@ -1,6 +1,6 @@
 # OutreachForge · 开发信自动化
 
-从 EasyGlobal AI 数字员工拆出的独立 Agent Skill 和 Python 命令行工具。支持候选名单筛选、由 Agent 起草个性化开发信、冻结预览、批准后批量 SMTP 提交，以及回执与人工反馈复盘。
+OutreachForge 用于准备和发送外贸开发信。它支持筛选候选名单、起草个性化邮件、预览完整内容、批准后批量 SMTP 发送，以及查看回执和记录人工反馈。
 
 ## 安装
 
@@ -20,7 +20,7 @@ python -m pip install -r requirements.txt
 python scripts/outreach.py intake --leads examples/leads.csv --output .outreachforge/intake.json
 ```
 
-`intake` 依据候选人的角色与公司归属给出 `selected`、`held` 和待核对项。主题及正文由宿主 Agent 或用户根据实际资料写入消息清单。 Skill 无需预置模型 API 密钥或 EasyGlobal 工作台。
+`intake` 依据候选人的角色与公司归属给出 `selected`、`held` 和待核对项。主题及正文由宿主 Agent 或用户根据实际资料写入消息清单。
 
 ## 配置发件邮箱并冻结预览
 
